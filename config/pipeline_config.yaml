@@ -1,0 +1,22 @@
+# Pipeline Configuration
+# =====================
+# Configuration for the Matrix Decomposition Pipeline.
+
+# Matrix construction parameters
+matrix_size: 5              # Size of the square matrix (n x n)
+dtype: float64              # Scalar type: float64 or float32
+seed: 42                    # Random seed for reproducibility
+
+# Which decompositions to run
+decompositions:
+  - lu
+  - qr
+  - svd
+  - evd
+  - cholesky
+
+# Solver parameters
+solver:
+  method: auto              # auto, lu, qr, cholesky, svd
+  tol: 1.0e-10              # Convergence tolerance for iterative solvers
+  max_iter: 500             # Max iterations for iterative solvers
